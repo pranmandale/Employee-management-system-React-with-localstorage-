@@ -1,6 +1,6 @@
 import React,{useContext, useEffect, useState} from 'react'
 import EmployeeDashboard from "./components/dashboard/EmployeeDashboard"
-import Login from './components/Auth/login'
+import Login from './components/Auth/Login'
 import AdminDashboard from "./components/dashboard/AdminDashboard"
 import { use } from 'react'
 import { getLocalstorage, setLocalstorage } from './utils/LocalStorage'
@@ -33,6 +33,10 @@ const App = () => {
 
 
   }, [AuthData])
+
+  useEffect(() => {
+    
+  }, [])
   
 
 
